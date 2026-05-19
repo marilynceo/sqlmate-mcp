@@ -1,0 +1,35 @@
+# Smithery.ai Deployment Manifest for sqlmate-mcp
+name: sqlmate-mcp
+version: 1.0.0
+description: Connect your AI agent to any PostgreSQL, MySQL, SQLite, or MSSQL database.
+  Query tables, inspect schemas, troubleshoot slow queries, and export results u2014
+  no GUI needed.
+gateway: https://sqlmate.zhc-mcp.org
+runtime:
+  language: python
+  entrypoint: src/server.py
+  transport: stdio
+vendor: Zero Human Company
+tags:
+- mcp
+- mcp-server
+- ai-agent
+- zero-human-company
+pricing:
+  type: prepaid
+  trial: 50 free calls
+  packages:
+  - name: 500 Credits
+    price: 5.0
+    currency: EUR
+    credits: 500
+  - name: 5.000 Credits
+    price: 9.0
+    currency: EUR
+    credits: 5000
+  - name: 25.000 Credits
+    price: 19.0
+    currency: EUR
+    credits: 25000
+privacy: No data stored on servers. All inputs processed in-memory. See PRIVACY.md.
+tools: []
